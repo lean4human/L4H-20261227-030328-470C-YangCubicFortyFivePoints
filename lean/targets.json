@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-030328-470C-YangCubicFortyFivePoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "38f52a0289f21c222954d16a7c8601beb638d56a3e68be7769b1702c26ecdf5f",
+      "source": {
+        "revision": "2da43b4c2856490d491ee31ea55a97331c1e0a36",
+        "path": "README.md",
+        "sha256": "852baf8aaf7d3f53106ba049a1c4f637550cd3d0bbb3999192f13b96ad1fdc09",
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, second entry, forty-five points in the first comment.",
+        "prior_credit": "Zhining Yang reports this minimum beyond the consecutive table in the first comment of OEIS A393931."
+      },
+      "reading": {
+        "en": {
+          "statement": "The least positive coefficient giving exactly $45$ points exists and is $a(45)=16384$.",
+          "title": "The least coefficient giving forty-five integral points",
+          "value": "Determine the exact count at the proposed coefficient and exclude all smaller positive coefficients for forty-five points."
+        },
+        "zh": {
+          "statement": "使 $P_k$ 恰有 $45$ 个点的最小正系数存在，且 $a(45)=16384$。",
+          "title": "恰有四十五个整点时的最小系数",
+          "value": "核实指定系数恰好给出四十五个点，并排除更小的正系数。"
+        }
+      }
+    }
+  }
 }
